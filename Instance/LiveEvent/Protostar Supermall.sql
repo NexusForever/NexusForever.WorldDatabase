@@ -14,6 +14,9 @@ SET @GUID = (SELECT IFNULL(MAX(`id`), 0) FROM `entity`);
 INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
     (@GUID + 1, 10, 68636, @WORLD, 0, 560.946, -908.0902, 119.026, -0.74631643, 0, 0, 30327, 0, 219, 219, 0, 0);
 
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 0);
+
 -- --------------------------------------
 -- Holiday WF14 - PE679 W3094 - Winterfest - Store Door1 Collision - PO4477 Doorbuster - KLW
 -- --------------------------------------
@@ -27,6 +30,9 @@ INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, 
 SET @GUID = (SELECT IFNULL(MAX(`id`), 0) FROM `entity`);
 INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
     (@GUID + 1, 4, 68301, @WORLD, 0, 553.7686, -885.0078, 453.0298, -1.5668298, 0, 0, 37016, 0, 219, 219, 0, 6758646);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 8);
 
 -- --------------------------------------
 -- Holiday WF14 - PE679 W3094 - Winterfest - Store Door2 Collision - PO4477 Doorbuster - KLW
@@ -113,6 +119,9 @@ SET @GUID = (SELECT IFNULL(MAX(`id`), 0) FROM `entity`);
 INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
     (@GUID + 1, 4, 68546, @WORLD, 0, 207.8343, -863.07965, 150.75232, -2.3613288, 0, 0, 37016, 0, 219, 219, 0, 6758640);
 
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 14);
+
 -- --------------------------------------
 -- Holiday WF14 - PE679 W3094 - Winterfest - Shop/Drop Store Door - PO4587 Shop/Drop - KLW
 -- --------------------------------------
@@ -120,6 +129,10 @@ SET @GUID = (SELECT IFNULL(MAX(`id`), 0) FROM `entity`);
 INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
     (@GUID + 1, 4, 68605, @WORLD, 0, 553.86584, -907.7868, 250.03004, -1.5768119, 0, 0, 37016, 0, 219, 219, 0, 6758647),
     (@GUID + 2, 4, 68605, @WORLD, 0, 553.9303, -907.6721, 297.293, 1.5747621, 0, 0, 37016, 0, 219, 219, 0, 6758649);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 17),
+    (@GUID + 2, @EVENTID, 17);
 
 -- --------------------------------------
 -- Holiday WF14 - PE679 W3094 - Winterfest - PO4388 Protostar Mall Greeter - KLW
@@ -168,12 +181,21 @@ INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, 
     (@GUID + 4, 4, 68943, @WORLD, 0, 455.04126, -885.248, 420.20193, 1.5747607, 0, 0, 37016, 0, 219, 219, 0, 6758645),
     (@GUID + 5, 4, 68943, @WORLD, 0, 455.1488, -885.20074, 483.35477, 1.5747607, 0, 0, 37016, 0, 219, 219, 0, 6758644);
 
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 23),
+    (@GUID + 2, @EVENTID, 22),
+    (@GUID + 3, @EVENTID, 22),
+    (@GUID + 5, @EVENTID, 15);
+
 -- --------------------------------------
 -- Holiday WF14 - PE679 W3094 - Winterfest - BOGO Door - CM1
 -- --------------------------------------
 SET @GUID = (SELECT IFNULL(MAX(`id`), 0) FROM `entity`);
 INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
     (@GUID + 1, 4, 68946, @WORLD, 0, 584.3216, -907.7299, 194.6364, 1.5747607, 0, 0, 37016, 0, 219, 219, 0, 6758650);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 19);
 
 -- --------------------------------------
 -- WF14 - Fire Sale - Door - CM1
@@ -182,6 +204,9 @@ SET @GUID = (SELECT IFNULL(MAX(`id`), 0) FROM `entity`);
 INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
     (@GUID + 1, 4, 68947, @WORLD, 0, 260.6289, -862.96674, 117.51661, 3.121888, 0, 0, 37016, 0, 219, 219, 0, 6758641);
 
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 13);
+
 -- --------------------------------------
 -- Holiday WF14 - PE679 W3094 - Winterfest - Main Event Door - CM1
 -- --------------------------------------
@@ -189,6 +214,10 @@ SET @GUID = (SELECT IFNULL(MAX(`id`), 0) FROM `entity`);
 INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
     (@GUID + 1, 4, 68948, @WORLD, 0, 273.08707, -862.4588, 296.23206, 1.5591606, 0, 0, 37016, 0, 219, 219, 0, 6758653),
     (@GUID + 2, 4, 68948, @WORLD, 0, 273.0974, -862.4321, 249.07814, 1.5709186, 0, 0, 37016, 0, 219, 219, 0, 6758654);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 12),
+    (@GUID + 2, @EVENTID, 12);
 
 -- --------------------------------------
 -- WF14 - W3094 - SuperMall Flavor - Store Clerk - KLW
@@ -2956,3 +2985,107 @@ INSERT INTO `entity_emote` (`Id`, `EmoteId`) VALUES
     (@GUID + 2, 423),
     (@GUID + 3, 423),
     (@GUID + 4, 422);
+
+-- --------------------------------------
+-- Holiday WF14 - PE679 W3094 - Gather Marker PO4526 AutoMania - KLW
+-- --------------------------------------
+SET @GUID = (SELECT IFNULL(MAX(`Id`), 0) FROM `entity`);
+INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
+    (@GUID + 1, 10, 68270, @WORLD, 0, 581.5787, -884.99036, 446.1447, 0, 0, 0, 30327, 0, 219, 219, 0, 0);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 8);
+
+-- --------------------------------------
+-- Holiday WF14 - PE679 W3094 - Gather Marker PO4537 Doorbuster - KLW
+-- --------------------------------------
+SET @GUID = (SELECT IFNULL(MAX(`Id`), 0) FROM `entity`);
+INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
+    (@GUID + 1, 10, 68285, @WORLD, 0, 503.97565, -908.0902, 405.0137, 0, 0, 0, 30327, 0, 219, 219, 0, 0);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 4);
+
+-- --------------------------------------
+-- Holiday WF14 - PE679 W3094 - Gather Marker PO4562 Batteries Toybots - KLW
+-- --------------------------------------
+SET @GUID = (SELECT IFNULL(MAX(`Id`), 0) FROM `entity`);
+INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
+    (@GUID + 1, 10, 68349, @WORLD, 0, 224.80719, -863.58887, 167.74323, 0, 0, 0, 30327, 0, 219, 219, 0, 0);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 2);
+
+-- --------------------------------------
+-- Holiday WF14 - PE679 W3094 - Gather Marker PO4567 Slanks - KLW
+-- --------------------------------------
+SET @GUID = (SELECT IFNULL(MAX(`Id`), 0) FROM `entity`);
+INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
+    (@GUID + 1, 10, 68397, @WORLD, 0, 203.344, -863.58887, 258.242, -3.1415925, 0, 0, 30327, 0, 219, 219, 0, 0);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 9);
+
+-- --------------------------------------
+-- WF14 - PE679 W3094 - Gather Marker BOGO - CM1
+-- --------------------------------------
+SET @GUID = (SELECT IFNULL(MAX(`Id`), 0) FROM `entity`);
+INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
+    (@GUID + 1, 10, 68425, @WORLD, 0, 546.484, -908.0902, 194.5074, 0, 0, 0, 30327, 0, 219, 219, 0, 0);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 7);
+
+-- --------------------------------------
+-- WF14 - PE679 W3094 - Gather Marker DEALS - CM1
+-- --------------------------------------
+SET @GUID = (SELECT IFNULL(MAX(`Id`), 0) FROM `entity`);
+INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
+    (@GUID + 1, 10, 68426, @WORLD, 0, 495.8271, -908.0903, 271.68674, 0, 0, 0, 30327, 0, 219, 219, 0, 0);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 6);
+
+-- --------------------------------------
+-- WF14 - Fire Sale - Gather Marker - CM1
+-- --------------------------------------
+SET @GUID = (SELECT IFNULL(MAX(`Id`), 0) FROM `entity`);
+INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
+    (@GUID + 1, 10, 68427, @WORLD, 0, 260.689, -862.30493, 144.464, -0.00064919627, -0.06530498, 0.07410802, 30327, 0, 219, 219, 0, 0);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 1);
+
+-- --------------------------------------
+-- WF14 - PE679 W3094 - Gather Marker Main event - CM1
+-- --------------------------------------
+SET @GUID = (SELECT IFNULL(MAX(`Id`), 0) FROM `entity`);
+INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
+    (@GUID + 1, 10, 68483, @WORLD, 0, 319.9684, -862.49176, 272.6546, 1.5707957, 0, 0, 30327, 0, 219, 219, 0, 0);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 12);
+
+-- --------------------------------------
+-- Holiday WF14 - PE679 W3094 - Gather Marker PO4603 Shop/Drop - KLW
+-- --------------------------------------
+SET @GUID = (SELECT IFNULL(MAX(`Id`), 0) FROM `entity`);
+INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
+    (@GUID + 1, 10, 68604, @WORLD, 0, 530.1604, -908.0902, 273.74344, 0, 0, 0, 30327, 0, 219, 219, 0, 0);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 5);
+
+-- --------------------------------------
+-- Holiday WF14 - PE679 W3094 - Gather Marker - DWS
+-- --------------------------------------
+SET @GUID = (SELECT IFNULL(MAX(`Id`), 0) FROM `entity`);
+INSERT INTO `entity` (`Id`, `Type`, `Creature`, `World`, `Area`, `X`, `Y`, `Z`, `RX`, `RY`, `RZ`, `DisplayInfo`, `OutfitInfo`, `Faction1`, `Faction2`, `QuestChecklistIdx`, `ActivePropId`) VALUES
+    (@GUID + 1, 10, 68651, @WORLD, 0, 474.68628, -885.00793, 483.7787, 0, 0, 0, 30327, 0, 219, 219, 0, 0),
+    (@GUID + 2, 10, 68651, @WORLD, 0, 421.455, -907.689, 272.347, 0, 0, 0, 30327, 0, 219, 219, 0, 0),
+    (@GUID + 3, 10, 68651, @WORLD, 0, 245.345, -863.2566, 366.348, 0, 0.049381405, 0, 30327, 0, 219, 219, 0, 0);
+
+INSERT INTO `entity_event` (`id`, `eventId`, `phase`) VALUES
+    (@GUID + 1, @EVENTID, 3),
+    (@GUID + 2, @EVENTID, 10),
+    (@GUID + 3, @EVENTID, 11);
