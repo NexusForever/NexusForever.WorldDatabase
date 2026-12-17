@@ -7,6 +7,10 @@ DELETE FROM `entity` WHERE `world` = @WORLD;
 SET @EVENTID = 679;
 DELETE FROM `entity_event` WHERE `eventId` = @EVENTID;
 
+DELETE FROM map_entrance WHERE mapId = @WORLD;
+INSERT INTO map_entrance (mapId, team, worldLocationId) VALUE
+    (@WORLD, 0, 47085);
+
 -- --------------------------------------
 -- Holiday WF14 - PE679 W3094 - Gather Marker PO4388 Mall Greeter - KLW
 -- --------------------------------------
