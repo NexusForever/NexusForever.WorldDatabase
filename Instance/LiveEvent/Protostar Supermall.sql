@@ -11,6 +11,10 @@ DELETE FROM map_entrance WHERE mapId = @WORLD;
 INSERT INTO map_entrance (mapId, team, worldLocationId) VALUE
     (@WORLD, 0, 47085);
 
+DELETE FROM instance_portal_entrance WHERE id = 181;
+INSERT INTO instance_portal_entrance (id, worldId) VALUE
+    (181, @WORLD);
+
 -- --------------------------------------
 -- Holiday WF14 - PE679 W3094 - Gather Marker PO4388 Mall Greeter - KLW
 -- --------------------------------------

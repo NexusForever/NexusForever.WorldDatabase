@@ -11,6 +11,10 @@ DELETE FROM map_entrance WHERE mapId = @WORLD;
 INSERT INTO map_entrance (mapId, team, worldLocationId) VALUE
     (@WORLD, 0, 50210);
 
+DELETE FROM instance_portal_entrance WHERE id = 228;
+INSERT INTO instance_portal_entrance (id, worldId) VALUE
+    (228, @WORLD);
+
 -- --------------------------------------
 -- Expedition: Hunger from the Void - w3404 - Return to Nexus - DWS
 -- --------------------------------------
