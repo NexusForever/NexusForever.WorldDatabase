@@ -7,10 +7,12 @@ DELETE FROM map_entrance WHERE mapId = @WORLD;
 INSERT INTO map_entrance (mapId, team, worldLocationId) VALUE
     (@WORLD, 0, 51206);
 
-DELETE FROM instance_portal_entrance WHERE id = 78;
-INSERT INTO instance_portal_entrance (id, worldId) VALUE
-    (78, @WORLD);
+-- Entrance portal (interactive)
+DELETE FROM instance_portal WHERE id = 78;
+INSERT INTO instance_portal (id, worldId, triggerVolumeId) VALUE
+    (78, @WORLD, NULL);
 
-DELETE FROM instance_portal_entrance WHERE id = 79;
-INSERT INTO instance_portal_entrance (id, worldId) VALUE
-    (79, @WORLD);
+-- Entrance portal (interactive)
+DELETE FROM instance_portal WHERE id = 79;
+INSERT INTO instance_portal (id, worldId, triggerVolumeId) VALUE
+    (79, @WORLD, NULL);
